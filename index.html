@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Science Student Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="nav-wrapper">
+      <nav aria-label="Primary" class="nav-bar">
+        <a class="brand" href="#">
+          <span class="brand-accent" aria-hidden="true"></span>
+          <span class="brand-text">Fareed Farooq</span>
+        </a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="page-wrap">
+      <header class="hero" role="banner">
+        <div class="inner">
+          <div class="hero-content">
+            <h1>Computer Science Student building fast, clean software.</h1>
+            <p class="subhead">
+              I build full-stack apps and machine learning projects with a focus
+              on clean UX and clear results.
+            </p>
+            <div class="actions">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a
+                class="btn ghost"
+                href="https://github.com/fareedf"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+              <a
+                class="btn ghost"
+                href="https://www.linkedin.com/in/fareedfarooq"
+                target="_blank"
+                rel="noreferrer"
+                >LinkedIn</a
+              >
+              <a class="btn ghost" href="mailto:fareedfarooq878@gmail.com"
+                >Email</a
+              >
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="hero-divider" aria-hidden="true"></div>
+
+      <main id="main">
+        <section id="projects" class="card reveal">
+          <div class="section-header">
+            <h2>Projects</h2>
+            <p class="muted">A few things I’ve built recently.</p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="card-top">
+                <div class="preview">
+                  <img
+                    src="./assets/Stocksenselogo.png"
+                    alt="StockSense AI preview"
+                  />
+                </div>
+
+                <div class="title-block">
+                  <h3>StockSense AI</h3>
+                  <p class="muted small">Type: Web App</p>
+                </div>
+              </div>
+
+              <div class="card-mid">
+                <p class="project-desc">
+                  StockSense AI is a Nextjs + Tailwind web app I built to
+                  practice full-stack basics and API integrations. It's an
+                  educational chatbot that explains stock market concepts in
+                  simple language.
+                </p>
+                <div class="tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">Tailwind CSS</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">API Integration</span>
+                  <span class="tag">Chatbot</span>
+                </div>
+              </div>
+
+              <div class="card-bottom">
+                <div class="card-actions">
+                  <a
+                    class="btn primary"
+                    href="https://github.com/fareedf/StockSense-AI"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    class="btn ghost"
+                    href="https://stock-sense-ai-ashen.vercel.app/chat"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Demo</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-top">
+                <div class="preview">
+                  <img
+                    src="./assets/CNNimage.png"
+                    alt="IMDB sentiment model diagram preview"
+                  />
+                </div>
+
+                <div class="title-block">
+                  <h3>IMDB Sentiment Analysis with CNN, LSTM, and BERT</h3>
+                  <p class="muted small">Type: Notebook</p>
+                </div>
+              </div>
+
+              <div class="card-mid">
+                <p class="project-desc">
+                  I built a sentiment classifier on the IMDB movie reviews
+                  dataset. The notebook cleans the text, builds a vocab, and
+                  trains two PyTorch models from scratch (CNN and bi-LSTM)
+                </p>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">NLP</span>
+                  <span class="tag">CNN</span>
+                  <span class="tag">Bi-LSTM</span>
+                  <span class="tag">BERT</span>
+                </div>
+              </div>
+
+              <div class="card-bottom">
+                <div class="card-actions">
+                  <a
+                    class="btn primary"
+                    href="https://github.com/fareedf/IMDB-Sentiment-Analysis-with-CNN-LSTM-and-BERT"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    class="btn ghost"
+                    href="https://github.com/fareedf/IMDB-Sentiment-Analysis-with-CNN-LSTM-and-BERT"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Demo</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="card-top">
+                <div class="preview">
+                  <img
+                    src="./assets/LinRegression.png"
+                    alt="NYC Airbnb regression chart preview"
+                  />
+                </div>
+
+                <div class="title-block">
+                  <h3>NYC AirBnb Price Regression</h3>
+                  <p class="muted small">Type: Notebook</p>
+                </div>
+              </div>
+
+              <div class="card-mid">
+                <p class="project-desc">
+                  Regression mini-project on the NYC Airbnb 2019 data: clean the
+                  listings, handle outliers, explore correlations, engineer
+                  features, and compare Linear, Lasso, Ridge, and ElasticNet
+                  models.
+                </p>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Regression</span>
+                  <span class="tag">scikit-learn</span>
+                  <span class="tag">Feature Engineering</span>
+                  <span class="tag">Elastic Net</span>
+                </div>
+              </div>
+
+              <div class="card-bottom">
+                <div class="card-actions">
+                  <a
+                    class="btn primary"
+                    href="https://github.com/fareedf/Nyc-airbnb-price-regression"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Code</a
+                  >
+                  <a
+                    class="btn ghost"
+                    href="https://github.com/fareedf/Nyc-airbnb-price-regression"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Demo</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills" class="card reveal">
+          <div class="section-header">
+            <h2>Skills</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-column">
+              <h3>Programming &amp; Scripting</h3>
+              <div class="skill-tags">
+                <span class="tag">Python</span>
+                <span class="tag">SQL</span>
+                <span class="tag">C</span>
+                <span class="tag">Java</span>
+                <span class="tag">R</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">TypeScript</span>
+              </div>
+            </div>
+            <div class="skill-column">
+              <h3>Machine Learning &amp; Data</h3>
+              <div class="skill-tags">
+                <span class="tag">pandas</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">scikit-learn</span>
+                <span class="tag">PyTorch</span>
+                <span class="tag">data preprocessing</span>
+                <span class="tag">exploratory data analysis</span>
+              </div>
+            </div>
+            <div class="skill-column">
+              <h3>Databases &amp; Data Engineering</h3>
+              <div class="skill-tags">
+                <span class="tag">SQL Server</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">SSIS</span>
+                <span class="tag">relational data modeling</span>
+                <span class="tag">query optimization</span>
+              </div>
+            </div>
+            <div class="skill-column">
+              <h3>Web &amp; Software Development</h3>
+              <div class="skill-tags">
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Git</span>
+                <span class="tag">unit testing</span>
+                <span class="tag">Agile</span>
+              </div>
+            </div>
+            <div class="skill-column">
+              <h3>Systems &amp; Tools</h3>
+              <div class="skill-tags">
+                <span class="tag">Linux</span>
+                <span class="tag">Docker</span>
+                <span class="tag">ARM v7</span>
+                <span class="tag">Jupyter</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">Figma</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="card reveal">
+          <div class="section-header">
+            <h2>About</h2>
+          </div>
+          <div class="about-text">
+            <p>
+              I’m a Computer Science student who enjoys turning ideas into
+              polished projects.
+            </p>
+            <p>
+              I like building full-stack apps and experimenting with machine
+              learning models.
+            </p>
+            <p>
+              I’m especially interested in data work; SQL, data modeling, and
+              making pipelines reliable.
+            </p>
+            <p>
+              I care about clean UI, readable code, and keeping things
+              lightweight.
+            </p>
+            <p>
+              Right now, I’m looking for 2026 internship opportunities to learn
+              from real teams.
+            </p>
+            <p>
+              Outside of classes, I’m usually building side projects or learning
+              new tech at my own pace.
+            </p>
+          </div>
+        </section>
+
+        <section id="contact" class="card reveal">
+          <div class="section-header">
+            <h2>Contact</h2>
+            <p class="muted">Best way to reach me is email.</p>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="mailto:fareedfarooq878@gmail.com"
+              >Email</a
+            >
+            <a
+              class="btn ghost"
+              href="https://github.com/fareedf"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub</a
+            >
+            <a
+              class="btn ghost"
+              href="https://www.linkedin.com/in/fareedfarooq"
+              target="_blank"
+              rel="noreferrer"
+              >LinkedIn</a
+            >
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <span class="muted">© <span id="year"></span> Fareed Farooq</span>
+          <span class="muted">Built with HTML/CSS/JS</span>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
